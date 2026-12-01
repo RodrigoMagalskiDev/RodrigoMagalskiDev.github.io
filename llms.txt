@@ -1,0 +1,143 @@
+# Rodrigo Magalski Rubin
+
+> Engenheiro de software especializado em soluções com IA: sistemas, aplicativos, integrações e sites que automatizam processos, com IA no produto e no desenvolvimento. Delphi, Java, Go, Flutter, React e SQL.
+
+Crio sistemas, aplicativos, integrações e sites com IA — para automatizar processos e entregar software de mais qualidade, do modelo de dados à produção. Hoje construo software de gestão pública na Digifred e produtos SaaS na Eidara. Também atendo projetos sob medida para empresas.
+
+- Localização: Frederico Westphalen, RS · Brasil — atende remotamente
+- Idiomas do site: português (https://rodrigomagalskidev.github.io/) e inglês (https://rodrigomagalskidev.github.io/en/)
+- Contato: rodrigomagalski.dev@gmail.com · LinkedIn: https://www.linkedin.com/in/rodrigo-magalski/ · GitHub: https://github.com/RodrigoMagalskiDev
+- Disponível para: projetos sob medida (freelance/consultoria) e oportunidades como Software Engineer
+
+## Sobre
+
+Sou engenheiro de software e uso IA em duas frentes: no meu processo de desenvolvimento — da ideia e do protótipo ao código, à refatoração e à correção de bugs — para entregar mais rápido sem abrir mão da qualidade, e dentro dos próprios produtos, como no gerador de desafios do Desconecte.
+
+Comecei em 2019 no suporte de um ERP usado por mais de 700 empresas de varejo, distribuição, farmácias, agropecuárias e supermercados. Conhecer o sistema pelo lado de quem usa me levou ao desenvolvimento: passei a criar módulos em Delphi, apps Android nativos em Java e Kotlin e integrações com APIs externas.
+
+Hoje, na Digifred, trabalho com GRP — software de gestão para órgãos públicos — em folha de pagamento, ponto eletrônico, licitações, compras e contabilidade, com integrações ao PNCP, LicitaCon e eSocial. Em paralelo, na Eidara, desenho e construo produtos SaaS completos: backend, web e mobile, com IA em todo o processo de desenvolvimento.
+
+Gosto de problemas que atravessam camadas: migrar dados entre sistemas, levar um legado Delphi para a web, ou fazer um app conversar com um ERP sem perder consistência — e de encontrar onde a IA tira trabalho repetitivo das pessoas.
+
+## Serviços
+
+- **Automação de processos com IA**: Rotinas manuais e repetitivas viram fluxos automáticos: leitura e preenchimento de documentos, triagem de mensagens, geração de relatórios e integrações que dispensam retrabalho.
+- **Integrações com IA**: Modelos como ChatGPT e Claude conectados aos seus sistemas: ERP, WhatsApp, APIs e bancos de dados — com regras claras sobre o que a IA pode ver e fazer.
+- **Sistemas e SaaS com IA**: Plataformas web completas, do modelo de dados ao deploy, com recursos de IA dentro do produto: assistentes, geração de conteúdo, sugestões e análises.
+- **Apps mobile**: Flutter e Android nativo: offline-first, notificações push, assinaturas no app, recursos de IA e publicação na Play Store e App Store.
+- **Sites e landing pages**: Sites rápidos, bilíngues e otimizados para buscadores e para ferramentas de IA, como este.
+- **Sistemas corporativos e legado**: ERP e GRP em Delphi e SQL, integrações com o governo (PNCP, LicitaCon, eSocial) e modernização de legado com apoio de IA na análise e na migração.
+
+## Como usa IA no desenvolvimento
+
+1. **Entendimento**: Levantamento do processo e dos requisitos, organizados no Jira com apoio do Rovo.
+2. **Protótipo**: Ideias validadas rápido, com ChatGPT para explorar alternativas antes de escrever código.
+3. **Desenvolvimento**: Claude Code e Codex aceleram código, testes e documentação — com as decisões de arquitetura nas minhas mãos.
+4. **Revisão e testes**: Todo código gerado com IA passa por revisão humana e testes antes de ir para produção.
+5. **Entrega e evolução**: Deploy contínuo, monitoramento e melhorias a partir do uso real.
+
+### Cuidados com qualidade e segurança
+
+- Revisão humana de tudo o que a IA produz
+- Testes automatizados nos fluxos críticos
+- Privacidade e LGPD: dados sensíveis só vão para um modelo quando é necessário e permitido
+- Custo de API previsível e monitorado
+- Código, dados e acessos ficam com o cliente
+
+## Projetos
+
+### Eidara+ — Fidelização, vitrine e vendas online para empresas
+
+- Papel: Responsável pelo produto de ponta a ponta: definição de funcionalidades, arquitetura multiempresa, modelagem de dados, API, interfaces web e publicação.
+- Problema: Pequenos negócios dependem de cartão fidelidade de papel e de marketplaces que cobram comissão por pedido. Faltava um jeito simples de vender online, receber agendamentos e fazer o cliente voltar — sem trocar o sistema de vendas que a empresa já usa.
+- Solução: Plataforma multiempresa: cada negócio ganha uma vitrine com link próprio para vender produtos e receber agendamentos, e um painel para gerir catálogo, pedidos, agenda e um programa de fidelidade com pontos, desafios, recompensas e campanhas. Os clientes acumulam pontos por loja em um portal único, e quem usa outro sistema de vendas emite no caixa um QR Code de uso único para o cliente pontuar.
+- Uso de IA: IA no processo: prototipação de telas e fluxos, criação de conteúdos e automação de partes do desenvolvimento — da implementação às integrações com Instagram e Google Maps.
+- Destaques: Fidelidade com pontos, desafios, recompensas e bônus por avaliação no Google; Pontos por compras externas via QR Code de uso único; Agenda por profissional ou por capacidade simultânea; Pedidos com envio opcional ao WhatsApp e integração com Instagram e Google Maps; Valores recalculados no servidor, transações idempotentes e rate limit
+- Stack: React, TypeScript, Vite, Tailwind CSS, Express, Cloud Functions, Firestore, Firebase Auth, Instagram API, Google Maps
+- Links: [Ver site](https://mais.eidara.com.br) · [Abrir demonstração](https://mais.eidara.com.br/conta/cliente?demo=1)
+
+### Eidara PET — Plataforma SaaS para o setor pet
+
+- Papel: Arquitetura e desenvolvimento completo: backend com API REST, painel web para as empresas e app mobile para os tutores, da modelagem de dados à publicação nas lojas.
+- Problema: Petshops, clínicas e hotéis para pets precisavam centralizar agenda, hospedagem e vacinação, e os tutores não tinham um canal único para encontrar serviços e agendar.
+- Solução: Dois produtos sobre o mesmo backend: um app para tutores, com empresas próximas, agendamentos, hospedagem, carteira de vacinação e pets perdidos ou para adoção; e um painel web para as empresas, com serviços, agenda, hotel, produtos, funcionários com permissões e relatórios.
+- Uso de IA: IA aplicada na evolução do código: refatoração, correção de bugs e melhorias de qualidade e desempenho, sempre com revisão e testes.
+- Destaques: Agendamentos automatizados pelo WhatsApp; Notificações push personalizadas; Busca por geolocalização; Controle de acesso por funcionário
+- Stack: Flutter, Flutter Web, API REST, JWT, Firebase, Push, AWS
+- Links: [Ver na Google Play](https://play.google.com/store/apps/details?id=br.com.rodrigomagalskidev.app_pet)
+
+### Eidara FIT — Gestão completa para academias e studios
+
+- Papel: Arquitetura, app mobile e painel web: regras de negócio da academia, integração com catracas e publicação nas lojas.
+- Problema: Academias gerenciavam alunos, treinos, contratos e acesso em ferramentas separadas, e o aluno ficava distante da rotina de treinos fora da academia.
+- Solução: Um painel web que centraliza clientes, funcionários e permissões, treinos, aulas, avaliações físicas, vendas, pacotes, contratos e promoções; e um app para o aluno acompanhar treinos e evolução, agendar aulas e comprar pacotes.
+- Uso de IA: IA aplicada na evolução do código: refatoração, correção de bugs e melhorias de qualidade e desempenho, sempre com revisão e testes.
+- Destaques: Integração com catracas; Avaliações físicas e evolução; Venda de pacotes no app; Logs de auditoria
+- Stack: Flutter, Angular, TypeScript, GraphQL, Firebase
+- Links: [Ver na Google Play](https://play.google.com/store/apps/details?id=br.com.eidara.eidarafit)
+
+### Comparaí — Listas de compras com comparação de preços
+
+- Papel: Produto próprio — design, app e backend
+- Problema: Organizar compras de supermercado e saber onde cada produto está mais barato, mesmo sem internet dentro da loja.
+- Solução: App offline-first para criar e compartilhar listas, com base ampla de produtos, histórico de compras e comparação de preços entre estabelecimentos.
+- Uso de IA: IA do início ao fim: da criação da ideia e prototipação ao desenvolvimento completo do app e do backend.
+- Destaques: Funciona offline e sincroniza depois; Listas compartilhadas; Relatórios de gastos
+- Stack: Flutter, Dart, Supabase, PostgreSQL
+
+### Desconecte — Minijogos offline para aproximar pessoas
+
+- Papel: Produto próprio — conceito, design de interface, app em Flutter, monetização e publicação na loja.
+- Problema: Encontros, viagens e reuniões acabam com todo mundo no celular. A ideia era usar o próprio celular para tirar as pessoas da tela: jogos rápidos, fáceis de começar e que funcionem em qualquer lugar, sem internet.
+- Solução: App de minijogos e desafios em três categorias — casal, dupla e grupo — com sessões de 10 a 30 minutos guiadas por prompts na tela. Um gerador de desafios por IA, interno ao app, monta jogos sob medida a partir da vibe do encontro, tempo disponível, nível de energia, local e faixa etária. O plano PRO, por assinatura no app, libera conteúdo premium sincronizado com a conta.
+- Uso de IA: Dentro do produto: gerador de desafios que monta jogos sob medida a partir da vibe do encontro, tempo, energia, local e faixa etária — funcionando dentro do app, sem depender de serviços externos.
+- Destaques: 100% offline, sem cadastro obrigatório para jogar; Gerador de desafios por IA sem serviços externos; Assinatura PRO no app, sincronizada com a conta; Interface escura com animações leves
+- Stack: Flutter, Dart, Firebase, IA generativa, Assinaturas in-app
+- Links: [Ver na Google Play](https://play.google.com/store/apps/details?id=br.com.rodrigomagalskidev.desconecte)
+
+### Outros projetos
+
+- **Digi Ponto**: Ponto eletrônico para servidores públicos (Digifred): registro online e offline, ajustes de marcação, justificativa de faltas, jornada em tempo real e espelho de ponto mensal. (Flutter, Offline-first, APIs REST) — [Google Play](https://play.google.com/store/apps/details?id=br.net.digifred.digiponto)
+- **Digi Servidor**: App da Digifred para servidores públicos consultarem, imprimirem e compartilharem contracheques e demonstrativos — folha mensal, férias, 13º salário e rescisões. (Flutter, APIs REST, PDF) — [Google Play](https://play.google.com/store/apps/details?id=br.net.digifred.digiservidor)
+- **Digi Assinatura**: Assinatura digital de documentos da contabilidade pública pelo celular: documentos pendentes, visualização em PDF e assinatura ou rejeição, integrada aos sistemas da Digifred. (Flutter, Assinatura digital, PDF) — [Google Play](https://play.google.com/store/apps/details?id=br.net.digifred.appdigiassinatura)
+- **Eidara Ticket**: Venda e controle de ingressos: site de vendas, painel de eventos e lotes, envio automático do ingresso pelo WhatsApp e validação por QR Code na entrada. (React, Vite, Supabase, PostgreSQL)
+- **Quiz Faction**: App oficial de pesquisa da Expofred 2022 para a UFSM: formulários personalizados, coleta offline em SQLite e sincronização com Firebase. Meu TCC, usado em produção durante a feira. (Flutter, SQLite, Firebase)
+- **2K Fest**: Venda e validação de ingressos para um evento beneficente do Rotaract, entregue em menos de uma semana: ingresso com QR Code pelo WhatsApp e checagem contra reutilização. (Flutter Web, Firebase, QR Code)
+
+## Experiência
+
+- **Software Engineer — Digifred Sistemas** (abr 2025 – atual): GRP — sistemas de gestão para órgãos públicos.
+- **Software Engineer — Eidara** (ago 2023 – atual): Sites, sistemas e apps sob medida — e os produtos SaaS Eidara+, Eidara PET e Eidara FIT.
+- **Desenvolvedor de Software — PBNEW Sistemas** (jan 2022 – abr 2025): ERP para mais de 700 empresas de varejo, distribuidoras, farmácias, agropecuárias e supermercados.
+- **Analista de Suporte de Sistemas — PBNEW Sistemas** (mai 2019 – dez 2021): Sustentação do ERP em produção, entre usuários e o time de desenvolvimento.
+
+## Stack
+
+- **IA e produtividade**: Claude Code, Codex, ChatGPT, Rovo, Jira, IA generativa, Engenharia de prompt
+- **Linguagens**: Delphi (Object Pascal), Java, Go, Dart, TypeScript, Kotlin, SQL
+- **Backend e integrações**: APIs REST, GraphQL, JSON, JWT, Firebase Auth, FCM, PNCP, eSocial, LicitaCon
+- **Front-end**: React, Angular, Flutter Web, Vite
+- **Mobile**: Flutter, Android nativo, MVVM, SQLite, Hive, Push notifications
+- **Bancos de dados**: Firebird, PostgreSQL, MySQL, SQLite, Supabase, Firestore
+- **Delphi e ERP**: FireDAC, FIBPlus, IBO, ACBr, FastReport, ReportBuilder, DevExpress
+- **Infra e práticas**: AWS, Docker, CI/CD, GitHub Actions, Git, Clean Architecture, SOLID, Design Patterns, Agile
+
+## Formação e certificações
+
+- Pós-graduação em Engenharia de Software — PUC Minas (2026 – em andamento)
+- Bacharelado em Sistemas de Informação — Universidade Federal de Santa Maria (UFSM) (Concluído em 2022)
+- AWS Cloud Technical Essentials — AWS
+- Claude Code em ação — Anthropic
+- Generative AI — IBM
+- AI Fundamentals — Google
+- Generative AI: Turbocharge Mobile App Development — SkillUp Online
+- IA generativa: engenharia de prompt — IBM
+- Academia do Flutter
+- Flutter: Android, iOS e Web — Udemy
+- Android completo com Kotlin e Java — Udemy
+- React Native do zero ao avançado — Udemy
+
+## Optional
+
+- [Site em inglês](https://rodrigomagalskidev.github.io/en/): Software engineer specializing in AI solutions: systems, apps, integrations and websites that automate processes, with AI in the product and in the development process. Delphi, Java, Go, Flutter, React and SQL.
+- [Currículo em PDF](https://rodrigomagalskidev.github.io/assets/files/Rodrigo_Magalski_Rubin.pdf)
