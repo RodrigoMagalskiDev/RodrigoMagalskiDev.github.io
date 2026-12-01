@@ -47,8 +47,12 @@ export function render(lang, config, dims) {
 
   const stats = t.stats.map((s) => `<li><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></li>`).join('');
 
-  const focus = t.focus
+  const sv = t.services;
+  const services = sv.items
     .map((f, i) => `<li class="focus"><span class="focus-no">${pad(i + 1)}</span><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></li>`)
+    .join('');
+  const process = sv.process
+    .map((f, i) => `<li class="step"><span class="focus-no">${pad(i + 1)}</span><h4>${esc(f.title)}</h4><p>${esc(f.text)}</p></li>`)
     .join('');
 
   const jobs = experience
@@ -73,7 +77,7 @@ export function render(lang, config, dims) {
       (p, idx) => `<article class="project" id="${p.id}" aria-labelledby="${p.id}-title">
         <header class="project-head">
           <span class="project-index">${pad(idx + 1)}</span>
-          <h3 id="${p.id}-title">${esc(p.name)}</h3>
+          <h3 id="${p.id}-title">${esc(p.name)}${p.ai ? ' <span class="badge-ai">IA</span>' : ''}</h3>
           <p class="project-tagline">${esc(L(p.tagline))}</p>
         </header>
         <div class="gallery" role="region" aria-label="${esc(t.projects.gallery)} — ${esc(p.name)}" tabindex="0">
@@ -89,6 +93,7 @@ export function render(lang, config, dims) {
             <div><dt>${esc(t.projects.role)}</dt><dd>${esc(L(p.role))}</dd></div>
             <div><dt>${esc(t.projects.challenge)}</dt><dd>${esc(L(p.challenge))}</dd></div>
             <div><dt>${esc(t.projects.solution)}</dt><dd>${esc(L(p.solution))}</dd></div>
+            ${p.ai ? `<div class="fact-ai"><dt>${esc(t.projects.ai)}</dt><dd>${esc(L(p.ai))}</dd></div>` : ''}
           </dl>
           <div class="project-side">
             <h4 class="mini-title">${esc(t.projects.highlights)}</h4>
@@ -132,14 +137,20 @@ export function render(lang, config, dims) {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Rodrigo Magalski Rubin',
-    jobTitle: 'Software Engineer',
+    jobTitle: pt ? 'Software Engineer · Soluções com IA' : 'Software Engineer · AI Solutions',
+    description: t.description,
     url,
     image: config.siteUrl + '/assets/img/rodrigo.jpg',
     email: 'mailto:' + config.email,
     address: { '@type': 'PostalAddress', addressLocality: 'Frederico Westphalen', addressRegion: 'RS', addressCountry: 'BR' },
     alumniOf: [{ '@type': 'CollegeOrUniversity', name: 'Universidade Federal de Santa Maria' }],
     worksFor: [{ '@type': 'Organization', name: 'Digifred Sistemas' }, { '@type': 'Organization', name: 'Eidara' }],
-    knowsAbout: ['Delphi', 'Java', 'Go', 'Flutter', 'React', 'Angular', 'SQL', 'REST APIs', 'ERP', 'SaaS'],
+    knowsAbout: [
+      'Artificial Intelligence', 'Generative AI', 'Large Language Models', 'AI process automation', 'AI integrations', 'Prompt engineering',
+      'Claude Code', 'Codex', 'ChatGPT',
+      'Delphi', 'Java', 'Go', 'Flutter', 'React', 'Angular', 'SQL', 'REST APIs', 'ERP', 'SaaS',
+    ],
+    makesOffer: sv.items.map((f) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: f.title, description: f.text } })),
     sameAs: [config.github, config.linkedin],
   };
 
@@ -163,6 +174,7 @@ export function render(lang, config, dims) {
 <meta property="og:locale" content="${pt ? 'pt_BR' : 'en_US'}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&display=swap">
@@ -180,7 +192,7 @@ ${
 <a class="skip" href="#main">${esc(t.skip)}</a>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="${base}"><span class="brand-name">Rodrigo Magalski</span><span class="brand-role">software engineer</span></a>
+    <a class="brand" href="${base}"><span class="brand-name">Rodrigo Magalski</span><span class="brand-role">software engineer · ${pt ? 'IA' : 'AI'}</span></a>
     <nav class="nav" id="nav" aria-label="${pt ? 'Principal' : 'Main'}"><ul>${nav}</ul></nav>
     <div class="header-actions">
       <a class="pill" href="${t.otherLang.href}" hreflang="${pt ? 'en' : 'pt-BR'}" title="${esc(t.otherLang.title)}">${t.otherLang.label}</a>
@@ -225,10 +237,22 @@ ${
     ${head('about', t.about.title)}
     <div>
       <div class="prose">${t.about.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="services-title">
+    ${head('services', sv.title, `<p class="section-intro">${esc(sv.intro)}</p>`)}
+    <div>
+      <ul class="focus-grid">${services}</ul>
       <div class="focus-wrap">
-        <h3 class="mini-title">${esc(t.focusTitle)}</h3>
-        <ul class="focus-grid">${focus}</ul>
+        <h3 class="mini-title">${esc(sv.processTitle)}</h3>
+        <ol class="steps">${process}</ol>
       </div>
+      <div class="focus-wrap">
+        <h3 class="mini-title">${esc(sv.careTitle)}</h3>
+        <ul class="checks">${sv.care.map((c) => `<li>${icon('check')}${esc(c)}</li>`).join('')}</ul>
+      </div>
+      <p class="cta services-cta"><a class="btn btn-primary" href="#contact">${esc(sv.cta)} ${icon('arrow')}</a></p>
     </div>
   </section>
 

@@ -4,6 +4,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import config from './site.config.mjs';
 import { render } from './src/render.mjs';
+import { llms } from './src/llms.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const src = join(root, 'src');
@@ -73,6 +74,7 @@ ${['/', '/en/']
 </urlset>
 `
 );
+writeFileSync(join(out, 'llms.txt'), llms(config));
 writeFileSync(join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`);
 const host = new URL(config.siteUrl).hostname;
 if (!host.endsWith('github.io')) writeFileSync(join(out, 'CNAME'), host + '\n');
