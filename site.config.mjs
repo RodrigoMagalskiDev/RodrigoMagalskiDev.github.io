@@ -2,7 +2,7 @@
 export default {
   // Domínio final, sem barra no fim. Usado em SEO (canonical, sitemap, Open Graph) e no arquivo CNAME.
   // Ex.: 'https://rodrigomagalski.dev' (enquanto não houver domínio próprio, use o endereço do GitHub Pages)
-  siteUrl: 'https://rodrigomagalskidev.github.io/rodrigomagalski.dev',
+  siteUrl: 'https://rodrigomagalskidev.github.io',
 
   // Formulário de contato (Web3Forms — gratuito). Crie a chave em https://web3forms.com
   // informando seu e-mail; ela chega na caixa de entrada. Sem chave, o formulário abre o app de e-mail.
