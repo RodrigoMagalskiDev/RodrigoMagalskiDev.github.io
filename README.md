@@ -36,7 +36,8 @@ Abra http://localhost:4321.
 ## Publicar no GitHub Pages
 
 1. Suba esta pasta para um repositório (ex.: `RodrigoMagalskiDev/portfolio`).
-2. Em **Settings → Pages**, escolha **Source: GitHub Actions**. O workflow em `.github/workflows/deploy.yml` faz o build a cada push na `main`.
+2. O workflow em `.github/workflows/deploy.yml` faz o build a cada push na `main` e publica `dist/` na branch `gh-pages`.
+   Em **Settings → Pages**, escolha **Source: Deploy from a branch** → `gh-pages` / `(root)`.
 3. Em **Settings → Pages → Custom domain**, informe o domínio e, no seu provedor de DNS, crie:
    - domínio raiz: registros `A` para `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `www`: `CNAME` para `RodrigoMagalskiDev.github.io`
