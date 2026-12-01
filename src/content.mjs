@@ -316,6 +316,9 @@ export const featured = [
     id: 'eidara-pet',
     name: 'Eidara PET',
     tagline: { pt: 'Plataforma SaaS para o setor pet', en: 'SaaS platform for the pet industry' },
+    links: [
+      { label: { pt: 'Ver na Google Play', en: 'View on Google Play' }, href: 'https://play.google.com/store/apps/details?id=br.com.rodrigomagalskidev.app_pet' },
+    ],
     role: {
       pt: 'Arquitetura e desenvolvimento completo: backend com API REST, painel web para as empresas e app mobile para os tutores, da modelagem de dados à publicação nas lojas.',
       en: 'Architecture and full development: REST API backend, web dashboard for businesses and mobile app for pet owners, from data modeling to store release.',
@@ -350,6 +353,9 @@ export const featured = [
     id: 'eidara-fit',
     name: 'Eidara FIT',
     tagline: { pt: 'Gestão completa para academias e studios', en: 'End-to-end management for gyms and studios' },
+    links: [
+      { label: { pt: 'Ver na Google Play', en: 'View on Google Play' }, href: 'https://play.google.com/store/apps/details?id=br.com.eidara.eidarafit' },
+    ],
     role: {
       pt: 'Arquitetura, app mobile e painel web: regras de negócio da academia, integração com catracas e publicação nas lojas.',
       en: 'Architecture, mobile app and web dashboard: gym business rules, turnstile integration and store release.',
