@@ -10,7 +10,7 @@ export default {
 
   // Contagem de visitas (GoatCounter — gratuito, sem cookies, dispensa banner de consentimento).
   // Crie uma conta em https://www.goatcounter.com e coloque aqui o código escolhido (ex.: 'rodrigomagalski').
-  goatcounterCode: '',
+  goatcounterCode: 'rodrigomagalski',
 
   email: 'rodrigomagalski.dev@gmail.com',
   github: 'https://github.com/RodrigoMagalskiDev',
